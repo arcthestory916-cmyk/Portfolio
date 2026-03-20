@@ -1,0 +1,99 @@
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 60px;
+  background: rgba(250, 250, 248, 0.93);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--br);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 3rem;
+  transition: box-shadow 0.3s;
+}
+.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,.06); }
+
+.logo {
+  font-family: var(--fd);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--tx);
+  letter-spacing: -0.02em;
+}
+.dot { color: var(--ac); font-style: italic; }
+
+.links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+.link {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--tm);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  position: relative;
+  transition: color 0.2s;
+}
+.link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0;
+  width: 0; height: 1px;
+  background: var(--ac);
+  transition: width 0.3s;
+}
+.link:hover { color: var(--tx); }
+.link:hover::after { width: 100%; }
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+}
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: var(--tx);
+  transition: all 0.3s;
+}
+.open1 { transform: translateY(6.5px) rotate(45deg); }
+.open2 { opacity: 0; }
+.open3 { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* Mobile Menu */
+.mobileMenu {
+  display: none;
+  position: fixed;
+  top: 60px; left: 0; right: 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--br);
+  padding: 1.5rem 2rem;
+  flex-direction: column;
+  gap: 0;
+  z-index: 199;
+}
+.mobileOpen { display: flex; }
+.mobileLink {
+  font-size: 0.9rem;
+  color: var(--tm);
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--br);
+  transition: color 0.2s;
+}
+.mobileLink:last-child { border-bottom: none; }
+.mobileLink:hover { color: var(--tx); }
+
+@media (max-width: 640px) {
+  .nav { padding: 0 1.5rem; }
+  .links { display: none; }
+  .hamburger { display: flex; }
+}

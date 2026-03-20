@@ -1,0 +1,32 @@
+.footer {
+  border-top: 1px solid var(--br);
+  padding: 2rem 0;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.copy {
+  font-size: 0.78rem;
+  color: var(--tb);
+  letter-spacing: 0.03em;
+}
+
+.top {
+  font-size: 0.72rem;
+  color: var(--tb);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.top:hover { color: var(--ac); }
+
+@media (max-width: 640px) {
+  .inner { justify-content: center; text-align: center; }
+}

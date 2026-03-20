@@ -1,0 +1,64 @@
+.bg { background: var(--bgs); }
+
+.inner {
+  max-width: 660px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.heading { text-align: center; }
+
+.desc {
+  font-size: 0.95rem;
+  color: var(--tm);
+  line-height: 1.9;
+  margin-bottom: 3rem;
+  font-weight: 300;
+}
+
+.email {
+  font-family: var(--fd);
+  font-size: clamp(1.2rem, 2.5vw, 1.85rem);
+  color: var(--tx);
+  font-weight: 400;
+  border-bottom: 1.5px solid var(--bh);
+  padding-bottom: 0.2rem;
+  transition: all 0.2s;
+  display: inline-block;
+  margin-bottom: 3rem;
+}
+.email:hover {
+  border-color: var(--ac);
+  color: var(--ac);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.social {
+  font-size: 0.72rem;
+  color: var(--tm);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: color 0.2s;
+  position: relative;
+}
+.social::after {
+  content: '';
+  position: absolute;
+  bottom: -2px; left: 0;
+  width: 0; height: 1px;
+  background: var(--ac);
+  transition: width 0.3s;
+}
+.social:hover { color: var(--ac); }
+.social:hover::after { width: 100%; }
+
+@media (max-width: 640px) {
+  .socials { gap: 1.5rem; }
+}
