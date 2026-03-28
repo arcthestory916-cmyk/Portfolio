@@ -35,15 +35,6 @@ export default function About() {
                 <p key={i}>{para}</p>
               ))}
             </div>
-
-            <div className={`${styles.stats} fade-up delay-2`}>
-              {personal.stats.map(({ value, label }) => (
-                <div key={label} className={styles.stat}>
-                  <span className={styles.statValue}>{value}</span>
-                  <span className={styles.statLabel}>{label}</span>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </div>

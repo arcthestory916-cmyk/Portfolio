@@ -11,11 +11,11 @@ export const personal = {
     "I focus on building smooth user experiences with animations, transitions, and clean component-based architecture. Recently, I built a Travel & Tour Booking website with motion effects and email-based booking functionality using EmailJS.",
     "I enjoy turning Figma designs into real, functional interfaces and continuously levelling up my frontend skills — one project at a time.",
   ],
-  stats: [
-    { value: "6+", label: "Months Exp." },
-    { value: "1", label: "Projects Built" },
-    { value: "∞", label: "Passion for UI" },
-  ],
+  // // stats: [
+  // //   { value: "6+", label: "Months Exp." },
+  // //   { value: "1", label: "Projects Built" },
+  // //   { value: "∞", label: "Passion for UI" },
+  // ],
 };
 
 export const skills = [
@@ -52,5 +52,14 @@ export const projects = [
     tech: ["React", "Vite", "Tailwind CSS", "EmailJS", "Framer Motion"],
     liveUrl: "https://travel-tours-update.vercel.app/", // ← replace
     githubUrl: "https://github.com/arcthestory916-cmyk/travel-tours-app", // ← replace
+  },
+  {
+    year: "2026",
+    title: "LuxeCartStudio",
+    description:
+      "A sleek e-commerce frontend for a luxury fashion brand, featuring smooth animations, responsive design, and seamless user experience.",
+    tech: ["React", "Vite", "Tailwind CSS", "Framer Motion"],
+    liveUrl: "#", // ← replace
+    githubUrl: "https://github.com/arcthestory916-cmyk/luxecartstudio", // ← replace
   },
 ];
